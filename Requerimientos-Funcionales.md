@@ -1,4 +1,4 @@
-**Requerimientos Funcionales**
+## **Requerimientos Funcionales**
 
 1. El sistema debe permitir el registro de usuarios con correo electrónico o identificación.
 
