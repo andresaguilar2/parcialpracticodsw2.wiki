@@ -1,5 +1,3 @@
-## Árbol de Priorización de Atributos de Calidad
-
 ```mermaid
 mindmap
   root((Atributos de Calidad))
