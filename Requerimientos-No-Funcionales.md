@@ -1,4 +1,4 @@
-**Requerimientos No Funcionales**
+## **Requerimientos No Funcionales**
 
 1. El sistema debe soportar picos de usuarios concurrentes sin caídas.
 
