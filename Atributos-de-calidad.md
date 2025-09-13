@@ -1,6 +1,8 @@
+**Atributos de Calidad**
+
 **Rendimiento:** tiempos de respuesta menores a 3 segundos en operaciones comunes.
 
-**Disponibilidad: **disponibilidad mínima del 99% mensual.
+**Disponibilidad:** disponibilidad mínima del 99% mensual.
 
 **Seguridad:** uso de TLS para cifrado en tránsito y almacenamiento seguro de datos.
 
