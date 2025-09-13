@@ -1,3 +1,5 @@
+**Requerimientos No Funcionales**
+
 1. El sistema debe responder rápido, incluso en horas de mucha demanda.
 
 2. El sistema debe estar disponible la mayor parte del tiempo (sin caídas).
