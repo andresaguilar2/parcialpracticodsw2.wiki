@@ -1,7 +1,7 @@
 ```mermaid
 mindmap
   root((Atributos de Calidad))
-    Disponibilidad (Alto, Alto) :::important
+    Disponibilidad (Alto, Alto)
       EC1: El sistema debe estar disponible 99.9% del tiempo
     Rendimiento (Alto, Alto)
       EC2: Responder en menos de 2s con 500 usuarios concurrentes
@@ -15,3 +15,4 @@ mindmap
       EC6: Cumplir estándares WCAG y ser accesible
     Mantenibilidad (Medio, Medio)
       EC7: Permitir cambios en menos de 4h de esfuerzo
+
