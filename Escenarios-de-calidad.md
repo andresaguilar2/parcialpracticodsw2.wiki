@@ -1,13 +1,13 @@
 ## Escenarios de calidad
 
-*Escenario 1 – Rendimiento:*
+**Escenario 1 – Rendimiento:**
 
-*Fuente:* 500 usuarios concurrentes.
+**Fuente:** 500 usuarios concurrentes.
 
-*Estímulo:* todos consultan el estado de trámites al mismo tiempo.
+**Estímulo:** todos consultan el estado de trámites al mismo tiempo.
 
-*Ambiente:* operación normal.
+**Ambiente:** operación normal.
 
-*Respuesta:* el sistema responde sin colapsar.
+**Respuesta:** el sistema responde sin colapsar.
 
-*Medida de la Respuesta:* tiempo de respuesta ≤ 3 segundos.
+**Medida de la Respuesta:** tiempo de respuesta ≤ 3 segundos.
