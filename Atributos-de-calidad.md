@@ -1,4 +1,4 @@
-# **Atributos de Calidad**
+### # **Atributos de Calidad**
 
 **Rendimiento:** tiempos de respuesta menores a 3 segundos en operaciones comunes.
 
